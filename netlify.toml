@@ -1,0 +1,3 @@
+# Plain static HTML site: no build step, serve the files in "MY WEBPAGE".
+[build]
+  publish = "MY WEBPAGE"
